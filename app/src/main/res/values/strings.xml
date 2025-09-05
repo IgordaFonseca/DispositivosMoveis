@@ -1,3 +1,11 @@
 <resources>
     <string name="app_name">HaVagas</string>
+    <string-array name="formacao_array">
+        <item>Fundamental</item>
+        <item>Medio</item>
+        <item>Graduacao</item>
+        <item>Especializacao</item>
+        <item>Mestrado</item>
+        <item>Doutorado</item>
+    </string-array>
 </resources>
